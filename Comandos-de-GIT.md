@@ -21,13 +21,14 @@ me dice el directorio en el que estaba
 me muestra el contenido de la carpeta
 
 ### Inicializar un respositorio en una carpeta
-> Antes de realizar cualquier respositorio primero hay que crear una carpeta en cualquier ruta, hacer "git bash here" desde dentro de la carpeta y inicializarlo. tambien se puede crear la carpeta desde dentro del git local.
+Antes de realizar cualquier respositorio primero hay que crear una carpeta en cualquier ruta, hacer "git bash here" desde dentro de la carpeta y inicializarlo. tambien se puede crear la carpeta desde dentro del git local.
 <br />
 + Git init <br />
 Inicializa la carpeta y crea un repositório.
-+ Git clone (url)<br />
-Sire para copiar un repositorio GIT.
->Si quiero copiar un repositorio en el mío primero tengo que clonar mi repositorio. <br />
++ Git clone (url) <br />
+Sirve para copiar un repositorio GIT. Si quiero copiar un repositorio en el mío primero tengo que clonar mi repositorio. 
+
+
 
 
 
