@@ -25,9 +25,21 @@ Antes de realizar cualquier respositorio primero hay que crear una carpeta en cu
 <br />
 + Git init <br />
 Inicializa la carpeta y crea un repositório.
++ git config --global user.name "" y git config --global user.email <br />
+antes de añadir ficheros al repositorio tengo que configurar datos personales para poder hacer un seguimiento de los cambios. 
 + Git clone (url) <br />
 Sirve para copiar un repositorio GIT. Si quiero copiar un repositorio en el mío primero tengo que clonar mi repositorio. 
++ ls -la <br />
+me muestra el contenido de la carpeta.
++ Git status <br />
+Sirve para poder ver el estado del repertorio. Si no tengo hecho ningun commit saldrá vacio.
++ nano ejemplo.txt <br />
+Con este comando estoy diciendo que voy a crear una fichero .txt, con el que voy a trabajar mas adelante. Puedo hacer un git status para ver el contenido del repositorio. 
++ git add ejemplo.txt <br />
+añade al repositorio el fichero ejemplo.txt para que podamos commitearlo despues. 
++ git commit -m "ejemplo añadido"
 
++ 
 
 
 
